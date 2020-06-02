@@ -1,10 +1,3 @@
-### Introduction
-
-OHDM-Website is the Website of OpenHistoricalDataMap.
-It uses Java Servlets and Java Server Pages(Jsp).
-This entry will make clear how to install and run this code on your own server.
-
-***
 ### Tomcat
 Apache Tomcat is an application server which serves Java applications to the user.
 Apache Tomcat is open source and implements Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies.
